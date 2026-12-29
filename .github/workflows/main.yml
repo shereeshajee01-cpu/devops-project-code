@@ -1,1 +1,21 @@
 
+on:workflow_dispatch
+name: nginx installation
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+      -name: update run
+       run: sudo apt-get update
+      -name: install nginx
+       run: sudo apt-get install nginx
+      -name: install postgresql
+       run: sudo apt-get install postgreql
+
+  job-2:
+    runs-on: ubuntu-latest
+     steps:
+      -name: running shell script
+       run: ./nginx/shell-script/test.sh   
+    
+     
