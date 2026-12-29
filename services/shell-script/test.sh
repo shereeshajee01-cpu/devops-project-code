@@ -1,6 +1,7 @@
  #!/bin/bash
- -name: update run
+ run: sudo apt-get update
        
- -name: install nginx
+  run: sudo apt-get install -y nginx
      
- -name: install postgresql
+ run: sudo apt-get install -y postgresql
+
