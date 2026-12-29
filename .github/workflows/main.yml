@@ -22,5 +22,5 @@ jobs:
 
       - name: run shell script
         run: |
-          chmod +x ./services/nginx/shell-script/test.sh
-          ./services/nginx/shell-script/test.sh
+          chmod +x ./nginx/shell-script/test.sh
+          ./nginx/shell-script/test.sh
