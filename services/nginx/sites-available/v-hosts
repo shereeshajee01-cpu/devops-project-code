@@ -1,0 +1,23 @@
+server {
+    root /home/ubuntu/devops-project-code/nginx/sites/Website1;
+    listen 80;
+    server_name www.newlowcost.store;
+    index index.html;
+
+}
+
+server {
+    root /home/ubuntu/devops-project-code/nginx/sites/Website2;
+    listen 80;
+    server_name new.store;
+    index index.html;
+
+}
+
+server {
+    root /home/ubuntu/devops-project-code/nginx/sites/Website3;
+    listen 80;
+    server_name newlowcost.store;
+    index index.html;
+
+}
